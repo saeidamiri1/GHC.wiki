@@ -9,12 +9,13 @@ source('https://raw.githubusercontent.com/saeidamiri1/GHC/master/SHC.R')
 ##  Spiral data 
 The spiral data is non-convex data 
  from Github
+```
 datasource <- "https://github.com/saeidamiri1/GHC/blob/master/SPIRAL.RData?raw=true"
 load(url(datasource))
 Spiral
 plot(Spiral)
-
-![Image of Yaktocat](https://github.com/saeidamiri1/GHC/blob/master/Rplot.jpeg)
+```
+![plotofdata](https://github.com/saeidamiri1/GHC/blob/master/Rplot.jpeg)
 
 # Load the source from Github
 source('https://raw.githubusercontent.com/saeidamiri1/GHC/master/SHC.R')
