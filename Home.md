@@ -14,6 +14,7 @@ load(url(datasource))
 Spiral
 plot(Spiral)
 
+![Image of Yaktocat]
 https://github.com/saeidamiri1/GHC/blob/master/Rplot.jpeg
 
 # Load the source from Github
