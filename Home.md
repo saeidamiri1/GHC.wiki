@@ -1,7 +1,7 @@
 # Load the source
-'''
+```
 source('https://raw.githubusercontent.com/saeidamiri1/GHC/master/SHC.R')
-'''
+```
 
 # Load Spiral data from Github
 datasource <- "https://github.com/saeidamiri1/GHC/blob/master/SPIRAL.RData?raw=true"
