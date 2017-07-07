@@ -1,4 +1,5 @@
-# Load the source
+# Source
+The source of codes are available in GitHub and using the following code can be upload in in R 
 ```
 source('https://raw.githubusercontent.com/saeidamiri1/GHC/master/SHC.R')
 ```
