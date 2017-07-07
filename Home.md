@@ -1,14 +1,20 @@
-# Source
+# General Hybrid Clustering
+
+## Source
 The source of codes are available in GitHub and using the following code can be upload in in R 
 ```
 source('https://raw.githubusercontent.com/saeidamiri1/GHC/master/SHC.R')
 ```
 
-# Load Spiral data from Github
+##  Spiral data 
+The spiral data is non-convex data 
+ from Github
 datasource <- "https://github.com/saeidamiri1/GHC/blob/master/SPIRAL.RData?raw=true"
 load(url(datasource))
 Spiral
 plot(Spiral)
+
+https://github.com/saeidamiri1/GHC/blob/master/Rplot.jpeg
 
 # Load the source from Github
 source('https://raw.githubusercontent.com/saeidamiri1/GHC/master/SHC.R')
