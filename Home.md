@@ -15,7 +15,7 @@ The spiral data is non-convex data from Github
 > Spiral
 > plot(Spiral)
 ```
-![plotofdata](https://github.com/saeidamiri1/GHC/blob/master/Rplot.jpeg| width=250)
+![plotofdata](https://github.com/saeidamiri1/GHC/blob/master/Rplot.jpeg){:height="24px" width="48px"}
 
 ## Necessary libraries
 The calculation might be time consuming for big data, the codes run parallely, load the following libraries 
