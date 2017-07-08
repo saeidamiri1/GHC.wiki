@@ -35,7 +35,8 @@ CLUS<-SHC(Spiral,3,B=200)
 CLUS
 plot(Spiral,col=CLUS)
 ```
-![plotofdata1](https://github.com/saeidamiri1/GHC/blob/master/Rplot1.jpeg)
+![plotofdata1](https://github.com/saeidamiri1/GHC/blob/master/Rplot01.jpeg)
+
 # To estimate the size of clusters
 EK(Spiral,B=200)
 
