@@ -28,12 +28,11 @@ To describe the codes, we used the spiral data which is non-convex data, the fol
 
 
 # Run the Cluster 
-The proposed method of 
-it is presented in Algorithm 2,
+The method of find clustering is refereed to as  Stabilized Hybrid Clustering (SHC) and its steps is presented in Algorithm 2,
 
 <img src="https://github.com/saeidamiri1/GHC/blob/master/algorithm1.png">
 
-The technique is fully nonparametric, to find the clusters, determine the size of cluster and number of iterations. The plot of data shows a cluster of size three might be appropriate to show the underlying structure, the following codes  run the clustering method for the size of #3 and 200 iterations,  obviously the method can recognize the underlying pattern.  Concerning B, run the code with different Bs and if you see huge different in result, increase the number of iterations. 
+The technique is fully nonparametric, and need a desired size and number of iterations. The plot of data shows a cluster of size three might be appropriate to show the underlying structure, the following codes  run the clustering method for the size of #3 and 200 iterations,  obviously the method can recognize the underlying pattern.  Concerning B, run the code with different Bs and if you see huge different in result, increase the number of iterations. 
 
 ```
 > CLUS<-SHC(Spiral,3,B=200)
