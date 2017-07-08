@@ -51,12 +51,19 @@ It is of interest to run the proposed method for a cluster of #4,  the following
 
 
 ##  Size of clusters
-Amiri et al. (2017) discussed a technique to estimate the size of clusters,  the function of ```EK() `` can provide an estimate,  the following code shows the function of estimating the size of clusters.  
+Amiri et al. (2017) discussed a technique to estimate the size of clusters,  it is presented in Algorithm 2,
+
+<img src="https://github.com/saeidamiri1/GHC/blob/master/algorithm1.png" width="300">
+
+  the function of ```EK() `` can provide an estimate,  the following code shows the function of estimating the size of clusters.  
 
 ```
 > EK(Spiral,B=200)
 [1] 3
 ```
+
+
+
 
 ### References 
 Amiri, S., Clarke, B, Clarke, J. & Koepke, H.A. (2017). A General Hybrid Clustering Technique.
