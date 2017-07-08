@@ -9,8 +9,15 @@ The source of codes are available in GitHub and using the following code can be 
 > source('https://raw.githubusercontent.com/saeidamiri1/GHC/master/SHC.R')
 ```
 
+Also the following libraries to run the calculation parallely, 
+
+```
+> library("foreach")
+> library("doParallel")
+```
+
 ##  Spiral data 
-The spiral data is non-convex data from Github
+To describe the codes, we used the spiral data which is non-convex data, the following codes download and plot it
 
 ```
 > datasource <- "https://github.com/saeidamiri1/GHC/blob/master/SPIRAL.RData?raw=true"
