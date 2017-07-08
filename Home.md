@@ -34,7 +34,7 @@ The following codes find a cluster of size #3
 > CLUS
 > plot(Spiral,col=CLUS)
 ```
-![plotofdata1](https://github.com/saeidamiri1/GHC/blob/master/Rplot01.jpeg)
+<img src="https://github.com/saeidamiri1/GHC/blob/master/Rplot01.jpeg" width="300">
 
 
 It is of interest to run the proposed method for a cluster of #4, 
@@ -45,7 +45,7 @@ It is of interest to run the proposed method for a cluster of #4,
 > plot(Spiral,col=CLUS)
 ```
 
-![plotofdata2](https://github.com/saeidamiri1/GHC/blob/master/Rplot02.jpeg)
+<img src="https://github.com/saeidamiri1/GHC/blob/master/Rplot02.jpeg" width="300">
 
 
 
