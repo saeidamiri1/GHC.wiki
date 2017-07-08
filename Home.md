@@ -2,7 +2,6 @@
 Clustering is an unsupervised technique used to find underlying structure in a dataset by grouping
 data points into subsets that are as homogeneous as possible, clustering is a widely used unsupervised technique for identifying natural classes within a set of data. Amiri et al. (2017) proposed a clustering technique for general clustering problems including those that have non-convex clusters. The proposed is fully nonparametric and it generates  clusters for a given desired number of clusters K.  They also discussed a method to estimate the number of clusters, the codes of finding clusters (```SHC(observation, K, B=200)```) and estimating the size  of cluster (``EK(observation,B=200)```) are implemented in R and easily can be used, these two codes using a non-convex data is explained in the below.   
 
-
 ## Source
 The source of codes are available in GitHub and using the following code can be uploaded in R 
 ```
@@ -29,7 +28,7 @@ To describe the codes, we used the spiral data which is non-convex data, the fol
 
 
 # Run the Cluster 
-The technique is fully nonparametric, to find the clusters, determine the size of cluster and number of iterations. The plot of data shows a cluster of size three might be appropriate to show the underlying structure, the following codes  run the clustering method for the size of #3 and 200 iterations,  obviously the method can recognize the underlying pattern. 
+The technique is fully nonparametric, to find the clusters, determine the size of cluster and number of iterations. The plot of data shows a cluster of size three might be appropriate to show the underlying structure, the following codes  run the clustering method for the size of #3 and 200 iterations,  obviously the method can recognize the underlying pattern.  Concerning B, run the code with different Bs and if you see huge different in result, increase the number of iterations. 
 
 ```
 > CLUS<-SHC(Spiral,3,B=200)
@@ -51,8 +50,8 @@ It is of interest to run the proposed method for a cluster of #4,  the following
 
 
 
-##  size of clusters
-Amiri et al. (2017) discussed a technique to estimate the size of clusters,  the function of ```EK() `` can provide an estimate,  
+##  Size of clusters
+Amiri et al. (2017) discussed a technique to estimate the size of clusters,  the function of ```EK() `` can provide an estimate,  the following code shows the function of estimating the size of clusters.  
 
 ```
 > EK(Spiral,B=200)
