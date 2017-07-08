@@ -27,17 +27,9 @@ To describe the codes, we used the spiral data which is non-convex data, the fol
 ```
 <img src="https://github.com/saeidamiri1/GHC/blob/master/Rplot.jpeg" width="300">
 
-## Necessary libraries
-The calculation might be time consuming for big data, the codes run parallely, load the following libraries 
 
-```
-> library("foreach")
-> library("doParallel")
-```
-
-# Cluster 
-The technique is completely nonparametric, to find the cluster determine the number of clus and number of  iterations. 
-The following codes find a cluster of size #3
+# Run the Cluster 
+The technique is fully nonparametric, to find the clusters, determine the size of cluster and number of iterations. The plot of data shows a cluster of size three might be appropriate to show the underlying structure, the following codes  run the clustering method for the size of #3 and 200 iterations,  
 
 ```
 > CLUS<-SHC(Spiral,3,B=200)
