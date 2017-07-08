@@ -50,6 +50,10 @@ plot(Spiral,col=CLUS)
 
 
 
-# To estimate the size of clusters
-EK(Spiral,B=200)
+##  size of clusters
+Amiri et al. (2017) discussed a technique to estimate the size of clusters,  the function of ```EK() `` can provide an estimate,  
 
+```
+> EK(Spiral,B=200)
+[1] 3
+```
