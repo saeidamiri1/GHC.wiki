@@ -1,6 +1,6 @@
 # General Hybrid Clustering
 Clustering is an unsupervised technique used to find underlying structure in a dataset by grouping
-data points into subsets that are as homogeneous as possible, clustering is a widely used unsupervised technique for identifying natural classes within a set of data. Amiri et al. (2017) proposed a clustering technique for general clustering problems including those that have non-convex clusters. The proposed is fully nonparametric and it generates a cluster  for a given desired number of clusters K.  They also discussed a method to estimate the number of clusters, the codes are implemented in R and easily can be used.    
+data points into subsets that are as homogeneous as possible, clustering is a widely used unsupervised technique for identifying natural classes within a set of data. Amiri et al. (2017) proposed a clustering technique for general clustering problems including those that have non-convex clusters. The proposed is fully nonparametric and it generates  clusters for a given desired number of clusters K.  They also discussed a method to estimate the number of clusters, the codes of finding clusters (```SHC(observation, K, B=200)```) and estimating the size  of cluster (``EK(observation,B=200)```) are implemented in R and easily can be used, these two codes using a non-convex data is explained in the below.   
 
 
 ## Source
