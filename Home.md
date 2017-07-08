@@ -28,6 +28,11 @@ To describe the codes, we used the spiral data which is non-convex data, the fol
 
 
 # Run the Cluster 
+The proposed method of 
+it is presented in Algorithm 2,
+
+<img src="https://github.com/saeidamiri1/GHC/blob/master/algorithm1.png">
+
 The technique is fully nonparametric, to find the clusters, determine the size of cluster and number of iterations. The plot of data shows a cluster of size three might be appropriate to show the underlying structure, the following codes  run the clustering method for the size of #3 and 200 iterations,  obviously the method can recognize the underlying pattern.  Concerning B, run the code with different Bs and if you see huge different in result, increase the number of iterations. 
 
 ```
@@ -55,7 +60,7 @@ Amiri et al. (2017) discussed a technique to estimate the size of clusters,  it 
 
 <img src="https://github.com/saeidamiri1/GHC/blob/master/algorithm2.png">
 
-  the function of ```EK() `` can provide an estimate,  the following code shows the function of estimating the size of clusters.  
+The codes of algorithm is packed in the function of ```EK() ``, the following code shows the function of estimating the size of clusters.  
 
 ```
 > EK(Spiral,B=200)
