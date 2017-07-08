@@ -26,12 +26,16 @@ library("foreach")
 library("doParallel")
 ```
 
-# To find the cluster of size of 3
+# Cluster 
+The technique is completely nonparametric, to find the cluster determine the number of clus and number of  iterations. 
+The following codes find a cluster of size #3
+
+```
 CLUS<-SHC(Spiral,3,B=200)
 CLUS
 plot(Spiral,col=CLUS)
-
-
+```
+![plotofdata1](https://github.com/saeidamiri1/GHC/blob/master/Rplot1.jpeg)
 # To estimate the size of clusters
 EK(Spiral,B=200)
 
