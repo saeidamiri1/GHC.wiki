@@ -29,7 +29,7 @@ To describe the codes, we used the spiral data which is non-convex data, the fol
 
 
 # Run the Cluster 
-The technique is fully nonparametric, to find the clusters, determine the size of cluster and number of iterations. The plot of data shows a cluster of size three might be appropriate to show the underlying structure, the following codes  run the clustering method for the size of #3 and 200 iterations,  
+The technique is fully nonparametric, to find the clusters, determine the size of cluster and number of iterations. The plot of data shows a cluster of size three might be appropriate to show the underlying structure, the following codes  run the clustering method for the size of #3 and 200 iterations,  obviously the method can recognize the underlying pattern. 
 
 ```
 > CLUS<-SHC(Spiral,3,B=200)
@@ -39,7 +39,7 @@ The technique is fully nonparametric, to find the clusters, determine the size o
 <img src="https://github.com/saeidamiri1/GHC/blob/master/Rplot01.jpeg" width="300">
 
 
-It is of interest to run the proposed method for a cluster of #4, 
+It is of interest to run the proposed method for a cluster of #4,  the following shows the codes and the clusters, 
 
 ```
 > CLUS<-SHC(Spiral,4,B=200)
