@@ -53,7 +53,7 @@ It is of interest to run the proposed method for a cluster of #4,  the following
 ##  Size of clusters
 Amiri et al. (2017) discussed a technique to estimate the size of clusters,  it is presented in Algorithm 2,
 
-<img src="https://github.com/saeidamiri1/GHC/blob/master/algorithm1.png" width="300">
+<img src="https://github.com/saeidamiri1/GHC/blob/master/algorithm2.png">
 
   the function of ```EK() `` can provide an estimate,  the following code shows the function of estimating the size of clusters.  
 
