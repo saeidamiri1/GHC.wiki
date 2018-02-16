@@ -93,7 +93,7 @@ The codes of algorithm is packed in the function of ```EK() ```, the following c
 # plot the dendrogram 
 > plot(hclust(KCLUS[[1]],method="single"),h=-1)
 ```
-<img src="https://github.com/saeidamiri1/GHC/blob/master/Rplot04.jpeg" width="300">
+<img src="https://github.com/saeidamiri1/GHC/blob/master/Rplot04.jpeg" width="500">
 
 
 ```
