@@ -1,6 +1,31 @@
 # General Hybrid Clustering
 Clustering is an unsupervised technique used to find underlying structure in a dataset by grouping
-data points into subsets that are as homogeneous as possible, clustering is a widely used unsupervised technique for identifying natural classes within a set of data. [Amiri et al. (2018)](https://arxiv.org/pdf/1503.01183v2.pdf)  proposed a clustering technique for general clustering problems including those that have non-convex clusters. The proposed is fully nonparametric and it generates  clusters for a given desired number of clusters K.  They also discussed a method to estimate the number of clusters, the codes of finding clusters (```SHC(observation,K,B=200,knmin,knmax)```) and estimating the size  of cluster (```EK(observation,B=200,knmin,knmax)```) are implemented in R and easily can be used, these two codes using a non-convex data is explained in the below.   
+data points into subsets that are as homogeneous as possible, clustering is a widely used unsupervised technique for identifying natural classes within a set of data. [Amiri et al. (2018)](https://arxiv.org/pdf/1503.01183v2.pdf) proposed a clustering technique for general clustering problems including those that have non-convex clusters. The proposed is fully nonparametric and it generates  clusters for a given desired number of clusters K.  They also discussed estimating the size of cluster.  
+  
+##  Clustering
+The proposed clustering method is referred to as Stabilized Hybrid Clustering (SHC) and its steps is presented in Algorithm 2,
+
+<img src="https://github.com/saeidamiri1/GHC/blob/master/algorithm1.png">
+
+Algorithm 1 is implemented in R,  
+
+```
+SHC(x,K,B=200,knmin,knmax)
+```
+
+The arguments are: x it is the observation, use with the R's matrix format. B is number of run to get a Stabilized Clusters, we used B=200 in our computations. Concerning B, run the code with different Bs and if you see huge different in result, increase the number of iterations. knmin and knmax are the minimum and maximum size of cluster to get the stabilized clustering. We used knmin=2 and knmax=n/5, where n is the size of observation.  
+This ```SHC()``` provides the distance matrix and the predicted cluster.  
+
+
+##  Size of Cluster
+[Amiri et al. (2018)](https://arxiv.org/pdf/1503.01183v2.pdf) also discussed a technique to estimate the size of clusters, it is presented in Algorithm 2,
+
+<img src="https://github.com/saeidamiri1/GHC/blob/master/algorithm2.png">
+
+Algorithm 2 is implemented in R,  
+```
+EK(observation,B=200,knmin,knmax)
+```
 
 ## Source
 The source of codes are available in GitHub and using the following code can be uploaded in R 
@@ -8,17 +33,21 @@ The source of codes are available in GitHub and using the following code can be 
 > source('https://raw.githubusercontent.com/saeidamiri1/GHC/master/SHC.R')
 ```
 
-Also the following libraries to run the calculation parallely, 
+Also load the following libraries to run the computations in parallely, 
 
 ```
 > library("foreach")
 > library("doParallel")
 ```
 
-##  Spiral data 
+##  Data set
 To describe the codes, we used the spiral data which is non-convex data, the following codes download and plot it
 
 ```
+> source('https://raw.githubusercontent.com/saeidamiri1/GHC/master/SHC.R')
+> library("foreach")
+> library("doParallel")
+
 > datasource <- "https://github.com/saeidamiri1/GHC/blob/master/SPIRAL.RData?raw=true"
 > load(url(datasource))
 > Spiral
@@ -28,11 +57,7 @@ To describe the codes, we used the spiral data which is non-convex data, the fol
 
 
 # Run the Cluster 
-The method of find clustering is refereed to as  Stabilized Hybrid Clustering (SHC) and its steps is presented in Algorithm 2,
-
-<img src="https://github.com/saeidamiri1/GHC/blob/master/algorithm1.png">
-
-The technique is fully nonparametric, and need a desired size and number of iterations. The plot of data shows a cluster of size three might be appropriate to show the underlying structure, the following codes  run the clustering method for the size of #3 and 200 iterations,  obviously the method can recognize the underlying pattern.  Concerning B, run the code with different Bs and if you see huge different in result, increase the number of iterations. 
+Once data and codes are loaded in R, the clustering can be obtained using the following script 
 
 ```
 > knmin0<-2
@@ -42,12 +67,16 @@ The technique is fully nonparametric, and need a desired size and number of iter
 > CLUS<-SHC(Spiral,3,B=200,knmin=knmin0,knmax=knmax0)
 ```
 
+The dendrogram can be plotted, 
 ```
 > # plot the dendrogram 
 > plot(hclust(CLUS[[1]],method="single"),h=-1)
 ```
 
 <img src="https://github.com/saeidamiri1/GHC/blob/master/Rplot01.jpeg" width="500">
+
+
+The predicted clusters are also available,
 
 ```
 > # print the assigned clusters to observation
@@ -61,6 +90,7 @@ The technique is fully nonparametric, and need a desired size and number of iter
 [247] 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
 [288] 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
 ```
+
 ```
 # plot the data with the assigned clusters
 plot(Spiral,col=CLUS[[2]])
