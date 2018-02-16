@@ -40,6 +40,9 @@ The technique is fully nonparametric, and need a desired size and number of iter
 > knmax0
 [1] 62
 > CLUS<-SHC(Spiral,3,B=200,knmin=knmin0,knmax=knmax0)
+```
+
+```
 > # plot the dendrogram 
 > plot(hclust(CLUS[[1]],method="single"),h=-1)
 ```
@@ -68,9 +71,8 @@ plot(Spiral,col=CLUS[[2]])
 It is of interest to run the proposed method for a cluster of #4,  the following shows the codes and the clusters, 
 
 ```
-> CLUS<-SHC(Spiral,4,B=200)
-> CLUS
-> plot(Spiral,col=CLUS)
+> CLUS<-SHC(Spiral,4,B=200,knmin=knmin0,knmax=knmax0)
+> plot(Spiral,col=CLUS[[2]])
 ```
 
 <img src="https://github.com/saeidamiri1/GHC/blob/master/Rplot03.jpeg" width="300">
@@ -78,7 +80,7 @@ It is of interest to run the proposed method for a cluster of #4,  the following
 
 
 ##  Size of clusters
-Amiri et al. (2018) also discussed a technique to estimate the size of clusters, it is presented in Algorithm 2,
+Amiri, S., Clarke, B, Clarke, J. & Koepke, H.A. (2018) also discussed a technique to estimate the size of clusters, it is presented in Algorithm 2,
 
 <img src="https://github.com/saeidamiri1/GHC/blob/master/algorithm2.png">
 
@@ -104,4 +106,4 @@ The codes of algorithm is packed in the function of ```EK() ```, the following c
 
 
 ### References 
-Amiri, S., Clarke, B, Clarke, J. & Koepke, H.A. (2017). A General Hybrid Clustering Technique.
+Amiri, S., Clarke, B, Clarke, J. & Koepke, H.A. (2018). A General Hybrid Clustering Technique.
