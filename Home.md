@@ -1,11 +1,11 @@
 # General Hybrid Clustering
-Clustering is an unsupervised technique used to find underlying structure in a dataset by grouping
-data points into subsets that are as homogeneous as possible, clustering is a widely used unsupervised technique for identifying natural classes within a set of data. [Amiri et al. (2018)](https://arxiv.org/pdf/1503.01183v2.pdf) proposed a clustering technique for general clustering problems including those that have non-convex clusters. The proposed is fully nonparametric and it generates  clusters for a given desired number of clusters K.  They also discussed estimating the size of cluster.  
+Clustering is an unsupervised technique to find underlying structure in a dataset by grouping
+data points into subsets that are as homogeneous as possible, clustering is a widely used unsupervised technique for identifying natural classes within a set of data. [Amiri et al. (2018)](https://arxiv.org/pdf/1503.01183v2.pdf) proposed a clustering technique for general clustering problems including those that have non-convex clusters. The proposed is fully nonparametric and it generates clusters for a given desired number of clusters K. They also discussed estimating the size of cluster.  
   
 ##  Clustering
-The proposed clustering method is referred to as Stabilized Hybrid Clustering (SHC) and its steps is presented in Algorithm 2,
+The proposed clustering method is referred to as Stabilized Hybrid Clustering (SHC) and its steps is presented in Algorithm 1,
 
-<img src="https://github.com/saeidamiri1/GHC/blob/master/algorithm1.png">
+<img src="https://github.com/saeidamiri1/GHC/blob/master/algorithm1.png" width="800">
 
 Algorithm 1 is implemented in R,  
 
@@ -13,14 +13,14 @@ Algorithm 1 is implemented in R,
 SHC(x,K,B=200,knmin,knmax)
 ```
 
-The arguments are: x it is the observation, use with the R's matrix format. B is number of run to get a Stabilized Clusters, we used B=200 in our computations. Concerning B, run the code with different Bs and if you see huge different in result, increase the number of iterations. knmin and knmax are the minimum and maximum size of cluster to get the stabilized clustering. We used knmin=2 and knmax=n/5, where n is the size of observation.  
+The arguments are: ```x``` is the observation, use the R's matrix format. ```B``` is number of run to get a stabilized clusters, we used B=200 in our computations. Concerning ```B```, run the code with different Bs and if you see huge different in result, increase the number of iterations. knmin and knmax are the minimum and maximum size of cluster to get the stabilized clustering. We used knmin=2 and knmax=n/5, where n is the sample size.  
 This ```SHC()``` provides the distance matrix and the predicted cluster.  
 
 
 ##  Size of Cluster
 [Amiri et al. (2018)](https://arxiv.org/pdf/1503.01183v2.pdf) also discussed a technique to estimate the size of clusters, it is presented in Algorithm 2,
 
-<img src="https://github.com/saeidamiri1/GHC/blob/master/algorithm2.png">
+<img src="https://github.com/saeidamiri1/GHC/blob/master/algorithm2.png" width="800">
 
 Algorithm 2 is implemented in R,  
 ```
@@ -41,7 +41,7 @@ Also load the following libraries to run the computations in parallely,
 ```
 
 ##  Data set
-To describe the codes, we used the spiral data which is non-convex data, the following codes download and plot it
+To describe the codes, we used the spiral data which is a non-convex data, the following script load source, dataset and plot it, 
 
 ```
 > source('https://raw.githubusercontent.com/saeidamiri1/GHC/master/SHC.R')
@@ -57,7 +57,7 @@ To describe the codes, we used the spiral data which is non-convex data, the fol
 
 
 # Run the Cluster 
-Once data and codes are loaded in R, the clustering can be obtained using the following script 
+Once the data and the codes are loaded in R, the clustering can be obtained using the following script 
 
 ```
 > knmin0<-2
@@ -67,7 +67,7 @@ Once data and codes are loaded in R, the clustering can be obtained using the fo
 > CLUS<-SHC(Spiral,3,B=200,knmin=knmin0,knmax=knmax0)
 ```
 
-The dendrogram can be plotted, 
+The dendrogram can be also plotted, 
 ```
 > # plot the dendrogram 
 > plot(hclust(CLUS[[1]],method="single"),h=-1)
