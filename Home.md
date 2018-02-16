@@ -44,7 +44,6 @@ The technique is fully nonparametric, and need a desired size and number of iter
 > plot(hclust(CLUS[[1]],method="single"),h=-1)
 ```
 
-```
 <img src="https://github.com/saeidamiri1/GHC/blob/master/Rplot01.jpeg" width="300">
 
 ```
