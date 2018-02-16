@@ -110,11 +110,7 @@ It is of interest to run the proposed method for a cluster of #4,  the following
 
 
 ##  Size of clusters
-Amiri, S., Clarke, B, Clarke, J. & Koepke, H.A. (2018) also discussed a technique to estimate the size of clusters, it is presented in Algorithm 2,
-
-<img src="https://github.com/saeidamiri1/GHC/blob/master/algorithm2.png">
-
-The codes of algorithm is packed in the function of ```EK() ```, the following code shows the function of estimating the size of clusters.  
+ The following script shows the function of estimating the size of clusters,
 
 ```
 > KCLUS<-EK(Spiral,B=200,knmin=knmin0,knmax=knmax0)
@@ -136,4 +132,4 @@ The codes of algorithm is packed in the function of ```EK() ```, the following c
 
 
 ### References 
-Amiri, S., Clarke, B, Clarke, J. & Koepke, H.A. (2018). A General Hybrid Clustering Technique.
+(Amiri, S., Clarke, B, Clarke, J. & Koepke, H.A. (2018). A General Hybrid Clustering Technique.)](https://arxiv.org/pdf/1503.01183v2.pdf)
