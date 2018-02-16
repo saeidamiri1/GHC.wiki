@@ -44,7 +44,7 @@ The technique is fully nonparametric, and need a desired size and number of iter
 > plot(hclust(CLUS[[1]],method="single"),h=-1)
 ```
 
-<img src="https://github.com/saeidamiri1/GHC/blob/master/Rplot01.jpeg" width="300">
+<img src="https://github.com/saeidamiri1/GHC/blob/master/Rplot01.jpeg" width="500">
 
 ```
 > # print the assigned clusters to observation
@@ -64,7 +64,7 @@ plot(Spiral,col=CLUS[[2]])
 ```
 <img src="https://github.com/saeidamiri1/GHC/blob/master/Rplot02.jpeg" width="300">
 
-?????????
+
 It is of interest to run the proposed method for a cluster of #4,  the following shows the codes and the clusters, 
 
 ```
@@ -73,12 +73,12 @@ It is of interest to run the proposed method for a cluster of #4,  the following
 > plot(Spiral,col=CLUS)
 ```
 
-<img src="https://github.com/saeidamiri1/GHC/blob/master/Rplot02.jpeg" width="300">
+<img src="https://github.com/saeidamiri1/GHC/blob/master/Rplot03.jpeg" width="300">
 
 
 
 ##  Size of clusters
-Amiri et al. (2017) discussed a technique to estimate the size of clusters,  it is presented in Algorithm 2,
+Amiri et al. (2018) discussed a technique to estimate the size of clusters,  it is presented in Algorithm 2,
 
 <img src="https://github.com/saeidamiri1/GHC/blob/master/algorithm2.png">
 
