@@ -1,6 +1,6 @@
 # General Hybrid Clustering
 Clustering is an unsupervised technique used to find underlying structure in a dataset by grouping
-data points into subsets that are as homogeneous as possible, clustering is a widely used unsupervised technique for identifying natural classes within a set of data. Amiri et al. (2017) proposed a clustering technique for general clustering problems including those that have non-convex clusters. The proposed is fully nonparametric and it generates  clusters for a given desired number of clusters K.  They also discussed a method to estimate the number of clusters, the codes of finding clusters (```SHC(observation, K, B=200)```) and estimating the size  of cluster (```EK(observation,B=200)```) are implemented in R and easily can be used, these two codes using a non-convex data is explained in the below.   
+data points into subsets that are as homogeneous as possible, clustering is a widely used unsupervised technique for identifying natural classes within a set of data. Amiri et al. (2017) proposed a clustering technique for general clustering problems including those that have non-convex clusters. The proposed is fully nonparametric and it generates  clusters for a given desired number of clusters K.  They also discussed a method to estimate the number of clusters, the codes of finding clusters (```SHC(observation,K,B=200,knmin,knmax)```) and estimating the size  of cluster (```EK(observation,B=200,knmin,knmax)```) are implemented in R and easily can be used, these two codes using a non-convex data is explained in the below.   
 
 ## Source
 The source of codes are available in GitHub and using the following code can be uploaded in R 
@@ -35,13 +35,37 @@ The method of find clustering is refereed to as  Stabilized Hybrid Clustering (S
 The technique is fully nonparametric, and need a desired size and number of iterations. The plot of data shows a cluster of size three might be appropriate to show the underlying structure, the following codes  run the clustering method for the size of #3 and 200 iterations,  obviously the method can recognize the underlying pattern.  Concerning B, run the code with different Bs and if you see huge different in result, increase the number of iterations. 
 
 ```
-> CLUS<-SHC(Spiral,3,B=200)
-> CLUS
-> plot(Spiral,col=CLUS)
+> knmin0<-2
+> knmax0<-floor(dim(Spiral)[1]/5)
+> knmax0
+[1] 62
+> CLUS<-SHC(Spiral,3,B=200,knmin=knmin0,knmax=knmax0)
+> # plot the dendrogram 
+> plot(hclust(CLUS[[1]],method="single"),h=-1)
+```
+
 ```
 <img src="https://github.com/saeidamiri1/GHC/blob/master/Rplot01.jpeg" width="300">
 
+```
+> # print the assigned clusters to observation
+> print(CLUS[[2]])
+  [1] 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ [42] 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ [83] 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+[124] 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+[165] 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+[206] 2 2 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+[247] 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+[288] 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+```
+```
+# plot the data with the assigned clusters
+plot(Spiral,col=CLUS[[2]])
+```
+<img src="https://github.com/saeidamiri1/GHC/blob/master/Rplot02.jpeg" width="300">
 
+?????????
 It is of interest to run the proposed method for a cluster of #4,  the following shows the codes and the clusters, 
 
 ```
