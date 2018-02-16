@@ -132,4 +132,4 @@ It is of interest to run the proposed method for a cluster of #4,  the following
 
 
 ### References 
-(Amiri, S., Clarke, B, Clarke, J. & Koepke, H.A. (2018). A General Hybrid Clustering Technique.)](https://arxiv.org/pdf/1503.01183v2.pdf)
+[Amiri, S., Clarke, B, Clarke, J. & Koepke, H.A. (2018). A General Hybrid Clustering Technique.](https://arxiv.org/pdf/1503.01183v2.pdf)
