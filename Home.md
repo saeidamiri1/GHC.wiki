@@ -40,11 +40,11 @@ We implemented the methods discussed [Amiri et al. (2018)](https://github.com/sa
  ```
 
 # Techniques
- We developed algorithms for clustering and estimating the size of cluster which are explained in the belows.
+ We developed algorithms for clustering and estimating the size of cluster which are explained in the below.
 ## Clustering
 The proposed clustering method is referred to as Stabilized Hybrid Clustering (SHC) and its steps is presented in Algorithm 1,
 
-<img src="https://github.com/saeidamiri1/GHC/blob/master/GHCsource/GHCsourceimages/algorithm1.png" width="800">
+<img src="https://github.com/saeidamiri1/GHC/blob/master/GHCsource/images/algorithm1.png" width="800">
 
 Algorithm 1 is implemented in R,
 
@@ -59,7 +59,7 @@ This ```SHC()``` provides the distance matrix and the predicted cluster.
 ## Size of Cluster
 [Amiri et al. (2018)](https://github.com/saeidamiri1/GHC/blob/master/manuscript/manuscript-vr3.pdf) also discussed a technique to estimate the size of clusters, it is presented in Algorithm 2,
 
-<img src="https://github.com/saeidamiri1/GHC/blob/master/images/algorithm2.png" width="800">
+<img src="https://github.com/saeidamiri1/GHC/blob/master/GHCsource/images/algorithm2.png" width="800">
 
 Algorithm 2 is implemented in R,
 ```
