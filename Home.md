@@ -8,6 +8,7 @@ data points into subsets that are as homogeneous as possible, clustering is a wi
 1. [Techniques](#techniques)
    - [Clustering](#clustering)
    - [Size of Cluster](#size-of-cluster)
+   - [accuracy index](#accuracy-index)
 2. [Data set](#datasets)
    - [Spiral data](#spiral-data)
    - [GARBER data](#garber-data)
@@ -64,6 +65,14 @@ This ```SHC()``` provides the distance matrix and the predicted cluster.
 Algorithm 2 is implemented in R,
 ```
 EK(observation,B=200,knmin,knmax)
+```
+
+##  accuracy index (AI)
+To compare the clustering method, we can calculate an accuracy index (AI), i.e., the proportion of data points correctly assigned to their cluster.
+
+```
+ library('mclust')
+ AI<-function(trueclu,obsclus)  1-classError(trueclu, obsclus)$errorRate
 ```
 
 # Data sets
@@ -316,10 +325,6 @@ To explain different  clustering methods, we run the clustering with [GARBER dat
 >
 >
 > ClasPred<-SHC(garber,6,B=200,knmin=knmin0,knmax=knmax0)
->
-> ## accuracy index (AI)
-> library('mclust')
-> AI<-function(trueclu,obsclus)  1-classError(trueclu, obsclus)$errorRate
 >
 > AI(ClasPred[[2]],cagarber)
 [1] 0.8169014
